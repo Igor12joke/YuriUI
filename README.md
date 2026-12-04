@@ -52,3 +52,8 @@ Follow these steps to build your own application package for YuriUI:
 
 - GitHub: [@Igor12joke](https://github.com/Igor12joke)
 - Email: hack55988@gmail.com
+
+!! WARNING !!
+This Is Old Version of YuriUI
+If you want to continue to get updates
+go to https://github.com/Igor12joke/YuriUI-AppMaker for new version.
